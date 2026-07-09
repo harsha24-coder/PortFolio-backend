@@ -102,7 +102,9 @@ app.get('/api/admin/stats', (req, res) => {
     recentResumeEvents: recentResumeEvents.all()
   });
 });
-
+app.get('/admin', (req, res) => {
+  res.sendFile(path.join(__dirname, 'public', 'admin.html'));
+});
 app.listen(PORT, () => {
   console.log(`Portfolio backend running on port ${PORT}`);
 });
