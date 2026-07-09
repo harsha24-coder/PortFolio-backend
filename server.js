@@ -106,3 +106,6 @@ app.get('/api/admin/stats', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Portfolio backend running on port ${PORT}`);
 });
+app.get('/', (req, res) => {
+  res.send('Backend is running successfully 🚀');
+});
